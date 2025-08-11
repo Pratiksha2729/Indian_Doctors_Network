@@ -1,0 +1,331 @@
+/* General Layout Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar Styles */
+header {
+  background-color: transparent; /* Transparent navbar */
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: fixed; /* Fix navbar at the top */
+  width: 100%;
+  z-index: 1000; /* Ensure it's above other content */
+  transition: background-color 0.3s ease; /* Smooth transition for background */
+}
+
+header.scrolled {
+  background-color: rgba(0, 0, 0, 0.7); /* Dark background when scrolled */
+}
+
+header .logo {
+  font-size: 2rem;
+  color: #1e40af; /* Change logo color to a darker blue */
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #1e40af; /* Blue color for links */
+  text-decoration: none;
+  font-size: 1.2rem;
+  padding: 8px 16px;
+}
+
+nav a:hover {
+  background-color: white;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+/* Dropdown Menu Styles */
+.dropdown {
+  position: relative;
+}
+
+.dropbtn {
+  background-color: #0c3b63;
+  color: white;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.dropbtn:hover {
+  background-color: #1e40af;
+}
+
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #0c3b63;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #1e40af;
+}
+
+/* Video Background */
+#home {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  
+}
+
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* Place the video behind content */
+}
+
+.content-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  z-index: 1; /* Ensure text appears above the video */
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #1e40af; /* Blue color for h1 text */
+}
+
+p {
+  font-size: 1.2rem;
+  color: #374151; /* Dark gray for general content text */
+}
+
+/* About Section */
+.main {
+  padding: 40px;
+  text-align: center;
+}
+
+.main1 {
+  padding: 40px;
+  text-align: center;
+  background-color: #f1f1f1;
+  margin-top: 20px;
+}
+
+/* Cards Section */
+.card {
+  padding: 1rem;
+  background: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card-footer {
+  margin-top: 1rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+/* About Section */
+.heading {
+  text-align: center;
+  font-size: 2rem;
+  color: #1e40af; /* Blue color for heading text */
+  margin-bottom: 2rem;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.text-block {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #374151; /* Dark gray for paragraph text */
+  margin-bottom: 1rem;
+}
+
+/* css for about section box*/
+/* General Layout Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main Box Container */
+.main-box {
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 1200px;  /* Max width for the main container */
+  background-color: #f8fafc;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Row Container (each row contains 3 sub-containers) */
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;  /* Spacing between rows */
+  flex-wrap: wrap; /* Ensure boxes wrap into the next row if necessary */
+}
+
+/* Individual Box Styles */
+.box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  flex: 1;  /* This makes the box take available space */
+  margin: 10px;  /* Adds margin around each box */
+  min-width: 280px;  /* Ensures boxes don't get too small on mobile */
+}
+
+/* Box Heading */
+.box h3 {
+  color: #1e40af;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.box ul {
+  list-style-type: none;
+}
+
+.box ul li {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+.box .cta-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #1e40af;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  margin-top: 15px;
+}
+
+.box .cta-button:hover {
+  background-color: #0c3b63;
+}
+
+/* Testimonial Styling */
+.testimonial {
+  margin-bottom: 15px;
+}
+
+.testimonial p {
+  font-size: 1.1rem;
+  color: #374151;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;  /* Stack the boxes vertically */
+  }
+
+  .box {
+    width: 100%;  /* Full width on smaller screens */
+    margin-bottom: 20px;
+  }
+}
+
+
+
+
+/* css for helthcare */
+.video-description-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  gap: 20px;
+}
+
+.video-section {
+  flex: 1;
+  max-width: 50%;
+}
+
+.video-content {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.text-section {
+  flex: 1;
+  max-width: 50%;
+  padding: 20px;
+}
+
+.text-section h2 {
+  font-size: 2rem;
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+.text-section p {
+  font-size: 1.1rem;
+  color: #374151;
+  line-height: 1.6;
+}
+
+
+
